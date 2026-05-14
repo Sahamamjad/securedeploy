@@ -44,14 +44,17 @@ SecureDeploy clones **public** GitHub repositories into an isolated temporary di
 ---
 
 ## Screenshots
+<img width="2880" height="1800" alt="Screenshot 2026-05-14 at 00 50 33" src="https://github.com/user-attachments/assets/eeebabc2-e722-4046-a56c-4f919b445717" />
+<img width="2880" height="1649" alt="Screenshot 2026-05-14 at 00 50 41" src="https://github.com/user-attachments/assets/b85e4520-9d5b-4e9b-97f6-08ceafd28c5d" />
+<img width="2880" height="1800" alt="Screenshot 2026-05-14 at 00 59 30" src="https://github.com/user-attachments/assets/438c22bf-d94b-4e07-8963-dc23d62b76fe" />
+<img width="1889" height="1776" alt="Screenshot 2026-05-14 at 01 03 47" src="https://github.com/user-attachments/assets/71cf620f-960c-4723-8c07-ebe431a464f1" />
+<img width="1316" height="1182" alt="Screenshot 2026-05-14 at 01 04 22" src="https://github.com/user-attachments/assets/1600474a-0d66-4390-85d6-5c7bd357ffef" />
+<img width="2385" height="1295" alt="Screenshot 2026-05-14 at 01 07 37" src="https://github.com/user-attachments/assets/55782614-c07a-4194-8bfa-49e98b2b68aa" />
 
-| Area        | Placeholder |
-|-------------|-------------|
-| Home / scan | Add `docs/screenshots/home.png` |
-| Dashboard   | Add `docs/screenshots/dashboard.png` |
-| History     | Add `docs/screenshots/history.png` |
 
-Replace paths after capturing UI — embed them here with standard Markdown images.
+
+
+
 
 ---
 
